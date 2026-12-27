@@ -3,11 +3,6 @@ name: Deploy Tatva to GitHub Pages
 on:
   push:
     branches: [main]
-    paths-ignore:
-      - 'README.md'
-      - '.vscode/**'
-      - '.gitignore'
-      - 'LICENSE*'
   workflow_dispatch:
 
 permissions:
